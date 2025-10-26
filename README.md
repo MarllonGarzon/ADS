@@ -1,2 +1,2 @@
-# ADS
-Acesso ao login de usuário e navegação na tela de hortifruti
+# ProjetoAds
+Telas de acesso ao login e navegação hortifruti
